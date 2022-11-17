@@ -5,7 +5,7 @@ import { useMap } from "react-raw-hooks/hooks/useMap"
 # Examples
 
 ## Create an Inventory
-```typescript
+```jsx
 
 type Item = "wood" | "brick" | "store"
 type Quantity = number

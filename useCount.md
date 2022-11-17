@@ -5,7 +5,7 @@ import { useCount } from "react-raw-hooks/hooks/useCount"
 # Examples
 
 ## Simple Counter
-```typescript
+```jsx
 const App = () => {
   const [count, { increment, decrement }] = useCount()
 
@@ -20,7 +20,7 @@ const App = () => {
 ```
 
 ## Custom Step Counter
-```typescript
+```jsx
 const App = () => {
   const [count, { increment, decrement, reset }] = useCount(50, { step: 5 })
 
@@ -36,7 +36,7 @@ const App = () => {
 ```
 
 ## Add and Subtract Counter
-```typescript
+```jsx
 const App = () => {
   const [count, { add, subtract }] = useCount(50)
 
@@ -51,7 +51,7 @@ const App = () => {
 ```
 
 ## Set a max and min Value
-```typescript
+```jsx
 const App = () => {
   const [count, { increment, decrement }] = useCount(50, { max: 100, min: 0, step: 5 })
 
