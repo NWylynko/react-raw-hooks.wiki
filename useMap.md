@@ -22,7 +22,7 @@ const App = () => {
   return (
     <>
       <span>You have {inventory.get("wood")} Wood</span>
-      <span>You have {inventory.get("wood")} Wood</span>
+      <span>You have {inventory.get("brick")} Bricks</span>
     </>
   )
 }
