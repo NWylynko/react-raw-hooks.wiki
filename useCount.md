@@ -1,10 +1,9 @@
-
-Import
 ```typescript
 import { useCount } from "react-raw-hooks/hooks/useCount"
 ```
 
-Simple Counter
+# Examples
+## Simple Counter
 ```typescript
 const App = () => {
   const [count, { increment, decrement }] = useCount()
